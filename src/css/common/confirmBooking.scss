@@ -1,0 +1,91 @@
+@import './variable.scss';
+
+.way-bill-top {
+  padding: $medium;
+  background: $backgrndLightBlue;
+  font-weight: $fontBold;
+}
+.booking-confirmation-wrapper {
+  text-transform: capitalize;
+  font-size: $small;
+  padding: $paddingSmall $paddingSmall 0;
+  .colored-cell {
+    color: $greenAmount;
+    font-weight: 500;
+  }
+
+  .color-dark {
+    color: $black;
+    font-weight: 500;
+  }
+
+  .booking-confirmation-section {
+    font-size: $small;
+    margin: 0 0 10px 0;
+    .large-font {
+      font-size: $large !important;
+    }
+    p {
+      margin: 0;
+    }
+    .sender-receiver {
+      margin-left: 0;
+      border-radius: 10px;
+      .sr-row {
+        display: flex;
+        font-size: $small;
+
+        .sr-label {
+          min-width: 155px;
+          font-size: $small;
+        }
+
+        .sr-value {
+          margin-left: 10px;
+          font-size: $small;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+      }
+    }
+    .bcp-link {
+      color: $themeColor;
+    }
+    .arrow-seperator {
+      margin: 0 !important;
+
+      .arrwo-svg {
+        width: 40px !important;
+        height: 30px !important;
+      }
+    }
+
+    .table-consignment {
+      &-head {
+        th {
+          padding: 5px;
+          font-size: $smaller;
+          border: 1px solid $defborderColor;
+        }
+      }
+
+      &-body {
+        td {
+          padding: 5px;
+          font-size: $small;
+          border: 1px solid $defborderColor;
+        }
+      }
+    }
+
+    .summary-item {
+      p {
+        font-size: $small;
+      }
+      .sr-value {
+        font-size: $large;
+      }
+    }
+  }
+}

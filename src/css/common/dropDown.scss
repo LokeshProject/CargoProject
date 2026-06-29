@@ -1,0 +1,497 @@
+@import '../common/variable.scss';
+.dropdown--wrapper {
+  //   margin: 50px;
+  //   width: 20%;
+  position: relative;
+
+  &--portal {
+    position: unset;
+  }
+
+  &.disable {
+    background: $disabledInput;
+    pointer-events: none;
+    cursor: not-allowed;
+    color: $disabledInputColor;
+  }
+
+  .inp--field {
+    width: 100%;
+    border: 2px solid $defborderColor;
+    background: $white;
+    height: 40px;
+    border-radius: 6px;
+    outline: none;
+    padding: 0 13px;
+    font-size: 13px;
+    color: $text;
+    font-weight: 500;
+    font-size: 15px !important;
+    cursor: pointer;
+
+    &.disable {
+      background: $disabledInput;
+      pointer-events: none;
+      cursor: not-allowed;
+      color: $disabledInputColor;
+    }
+
+    &:focus , &.active {
+      border: 2px solid #0086ff;
+    }
+  }
+
+  .actn--Txt {
+    position: absolute;
+    top: 12px;
+    right: 13px;
+    transition: 0.3s all;
+    font-size: 12px;
+    color: #0086ff;
+    font-weight: 500;
+    text-decoration: underline;
+  }
+
+  .caret--icon {
+    position: absolute;
+    top: 9px;
+    right: 13px;
+    transition: 0.3s all;
+    font-size: initial;
+    pointer-events: none;
+  }
+
+  .cross--icon {
+    position: absolute;
+    top: 7px;
+    right: 28px;
+    cursor: pointer;
+    background: #fff;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    font-size: initial;
+
+    .cross {
+      position: relative;
+      left: 7px;
+      top: 3px;
+    }
+
+    &:hover {
+      background: #f1f1f1;
+    }
+  }
+
+  .inp--label {
+    position: absolute;
+    top: 10px;
+    left: 13px;
+    font-size: 13px;
+    color: #666;
+    // font-weight: 500;
+    transition: 0.3s all;
+    pointer-events: none;
+    &.watch--icon {
+        left: 32px !important;
+        top: 12px !important;
+      }
+    &.active {
+      background: #fff;
+      color: #0086ff;
+      padding: 0 3px;
+      top: -8px;
+      left: 13px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    &.filled {
+      background: #fff;
+      color: #666;
+      padding: 0 3px;
+      top: -8px;
+      left: 13px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+  }
+
+  .drop--wrapper {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 45px;
+    z-index: 10;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    .drop-search-none {
+      display: none;
+    }
+
+    .drop--search {
+      position: relative;
+
+      .search {
+        border: 0;
+        width: 100%;
+        padding: 10px 20px 10px 35px;
+        outline: none;
+        font-size: 14px;
+        color: #000;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+      }
+
+      .search--icon {
+        position: absolute;
+        top: 10px;
+        left: 11px;
+      }
+    }
+
+        .drop--content {
+          border-top: 2px solid #ddd;
+          //   max-height: 200px;
+          max-height: 300px;
+          overflow-y: scroll;
+    
+          .drop--item {
+            display: flex;
+            padding: 0 10px;
+            height: 40px;
+            align-items: center;
+            cursor: pointer;
+            color: #000;
+            font-weight: 500;
+            font-size: 13px;
+    
+            &.selected {
+              color: $themeColor;
+            }
+    
+            &.highlighted,
+            &:hover {
+              background: $themeColor;
+              color: $white;
+    
+              .search--checkbox {
+                border-color: $white;
+                background: $white;
+    
+                &.checked {
+                  border-color: $white;
+                }
+              }
+            }
+    
+            &.highlighted1,
+            &:hover {
+              background: $themeColor;
+              color: $white;
+    
+              .MuiCheckbox-root {
+                svg {
+                  color: white;
+                  border-radius: 4px;
+                }
+              }
+              .search--checkbox {
+                border-color: $white;
+                background: $white;
+    
+                &.checked {
+                  border-color: $white;
+                }
+              }
+            }
+    
+            &:hover .search--checkbox {
+              background-color: $white;
+            }
+    
+            .search--checkbox {
+              width: 18px;
+              height: 18px;
+              border: 2px solid #777;
+              border-radius: 3px;
+              margin: 0 10px 0 0;
+              flex-shrink: 0;
+    
+              .check {
+                position: relative;
+                top: -2px;
+              }
+    
+              &.checked {
+                background: #0086ff;
+                border-color: #0086ff;
+              }
+            }
+          }
+    
+          .not--found {
+            padding: 10px 20px;
+          }
+    
+          &.scroll {
+            &::-webkit-scrollbar-track {
+              box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+              border-radius: 8px;
+              background-color: #f5f5f5;
+            }
+    
+            &::-webkit-scrollbar {
+              width: 4px;
+              background-color: #f5f5f5;
+            }
+    
+            &::-webkit-scrollbar-thumb {
+              background-color: #f5f5f5;
+              border-radius: 8px;
+              border: 2px solid #f5f5f5;
+            }
+          }
+        }
+
+    &.drop-input-wrapper {
+      .drop-input-content {
+        padding: 20px;
+        overflow: initial;
+        height: auto;
+
+        // .input--wrapper{
+        //   &:first-child{
+        //     border-bottom: 1px solid #b8b8b8;
+        //     padding-bottom: 20px;            
+        //   }
+        // }
+        .continueBtn {
+          width: 100%;
+          font-size: 15px;
+          background: #fe5200;
+          color: #fff;
+        }
+      }
+    }
+  }
+  .drop--wrapper1 {
+    top: auto; // Reset top positioning
+    bottom: 100%; // Position it above the input
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 45px;
+    z-index: 10;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    
+    .drop-search-none {
+      display: none;
+    }
+
+    .drop--search {
+      position: relative;
+
+      .search {
+        border: 0;
+        width: 100%;
+        padding: 10px 20px 10px 35px;
+        outline: none;
+        font-size: 14px;
+        color: #000;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+      }
+
+      .search--icon {
+        position: absolute;
+        top: 10px;
+        left: 11px;
+      }
+    }
+
+        .drop--content {
+          border-top: 2px solid #ddd;
+          //   max-height: 200px;
+          height: 170px;
+          overflow-y: scroll;
+    
+          .drop--item {
+            display: flex;
+            padding: 0 10px;
+            height: 40px;
+            align-items: center;
+            cursor: pointer;
+            color: #000;
+            font-weight: 500;
+            font-size: 13px;
+    
+            &.selected {
+              color: $themeColor;
+            }
+    
+            &.highlighted,
+            &:hover {
+              background: $themeColor;
+              color: $white;
+    
+              .search--checkbox {
+                border-color: $white;
+                background: $white;
+    
+                &.checked {
+                  border-color: $white;
+                }
+              }
+            }
+    
+            &.highlighted1,
+            &:hover {
+              background: $themeColor;
+              color: $white;
+    
+              .MuiCheckbox-root {
+                svg {
+                  color: white;
+                  border-radius: 4px;
+                }
+              }
+              .search--checkbox {
+                border-color: $white;
+                background: $white;
+    
+                &.checked {
+                  border-color: $white;
+                }
+              }
+            }
+    
+            &:hover .search--checkbox {
+              background-color: $white;
+            }
+    
+            .search--checkbox {
+              width: 18px;
+              height: 18px;
+              border: 2px solid #777;
+              border-radius: 3px;
+              margin: 0 10px 0 0;
+              flex-shrink: 0;
+    
+              .check {
+                position: relative;
+                top: -2px;
+              }
+    
+              &.checked {
+                background: #0086ff;
+                border-color: #0086ff;
+              }
+            }
+          }
+    
+          .not--found {
+            padding: 10px 20px;
+          }
+    
+          &.scroll {
+            &::-webkit-scrollbar-track {
+              box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+              border-radius: 8px;
+              background-color: #f5f5f5;
+            }
+    
+            &::-webkit-scrollbar {
+              width: 4px;
+              background-color: #f5f5f5;
+            }
+    
+            &::-webkit-scrollbar-thumb {
+              background-color: #f5f5f5;
+              border-radius: 8px;
+              border: 2px solid #f5f5f5;
+            }
+          }
+        }
+
+    &.drop-input-wrapper {
+      .drop-input-content {
+        padding: 20px;
+        overflow: initial;
+        height: auto;
+
+        // .input--wrapper{
+        //   &:first-child{
+        //     border-bottom: 1px solid #b8b8b8;
+        //     padding-bottom: 20px;            
+        //   }
+        // }
+        .continueBtn {
+          width: 100%;
+          font-size: 15px;
+          background: #fe5200;
+          color: #fff;
+        }
+      }
+    }
+  }
+  
+  &.inputDropdownCustomise {
+    .inp--field {
+      &:focus {
+        border: 2px solid #0086ff;
+        background: #0086ff;
+        box-shadow: none;
+      }
+    }
+    .inp--label {
+      position: absolute;
+      top: 10px;
+      left: 13px;
+      font-size: 13px;
+      color: #666;
+      // font-weight: 500;
+      transition: 0.3s all;
+      pointer-events: none;
+
+      &.active {
+        color: #fff;
+        padding: 0 3px;
+        top: 10px;
+        left: 13px;
+        font-size: 12px;
+        font-weight: 500;
+        background: transparent;
+      }
+
+      &.filled {
+        color: #808080;
+        padding: 0 3px;
+        top: -8px;
+        left: 13px;
+        font-size: 12px;
+        font-weight: 500;
+        background: #fff;
+      }
+    }
+    .drop--wrapper {
+      .drop--content{
+        border-top: 0;
+      }
+    }
+    svg.svg-inline--fa.fa-caret-up {
+      color: #fff;
+  }
+  }
+}
+.disbaled-crossing{
+  .inp--field {
+    &.disable {
+      background: #fff;
+      color: #444;
+    }
+  }
+}

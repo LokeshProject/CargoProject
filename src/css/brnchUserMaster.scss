@@ -1,0 +1,509 @@
+.brnchUsrMaster {
+  padding: 10px 24px;
+  border-bottom: 1px solid #ccc;
+
+  .brnchUsrMasterBtn {
+    margin-right: 10px;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    border-radius: 30px;
+
+    &:hover {
+      background-color: #0086ff;
+      color: white;
+    }
+  }
+
+  .active {
+    background-color: #0086ff;
+    color: white;
+  }
+}
+
+.reportButton {
+  .receiveitembtn {
+    border: 1px #fe5200;
+    border-color: #fe5200;
+    color: #fe5200;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: Uppercase;
+    border: 2px solid #fe5200;
+
+    &:hover {
+      border-color: #fe5200;
+      background-color: #fe5200;
+      color: #fff;
+    }
+  }
+
+  .loactionBtn {
+    display: flex;
+    padding: 7px 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border-radius: 6px;
+    border: 0.5px solid #0086FF;
+    background: #E5F3FF;
+    overflow: hidden;
+    color: #0086FF;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: normal;
+  }
+
+  .receiveitemExcelBtn {
+    border-color: #fe5200;
+    cursor: pointer;
+    color: #fe5200;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: Uppercase;
+    padding: 10px 15px;
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid #fe5200;
+
+    &:hover {
+      border-color: #fe5200;
+      background-color: #fe5200;
+      color: #fff;
+    }
+  }
+}
+
+.scrollBlue {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  /* Track */
+  &::-webkit-scrollbar-track {
+    background: #d9d9d9;
+    border-top-right-radius: 10px;
+  }
+
+  /* Handle */
+  &::-webkit-scrollbar-thumb {
+    background: #0086FF;
+  }
+
+  /* Handle on hover */
+  &::-webkit-scrollbar-thumb:hover {
+    background: #0086FF;
+  }
+}
+
+.BranchPageTabContainer {
+  .MuiTabs-scrollButtons.Mui-disabled {
+    opacity: 1;
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+    background-color: grey !important;
+    font-size: 20px;
+    color: white !important;
+    margin-top: 0px;
+  }
+
+  .Mui-disabled {
+    background-color: transparent !important;
+    border: none !important;
+    color: red;
+  }
+
+  .MuiTabs-scrollButtons {
+    opacity: 1;
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+    background-color: #0086ff !important;
+    font-size: 20px;
+    color: white !important;
+    margin-top: 0px
+  }
+
+  .MuiTab-root {
+    letter-spacing: 0em;
+    padding: 10px 15px !important;
+    margin: 0px;
+    color: #444;
+    font-weight: 600;
+
+  }
+
+  .MuiTabs-scrollButtons {
+    font-weight: 900 !important;
+    margin-top: -1px;
+
+    .MuiSvgIcon-root {
+      font-size: x-large !important;
+    }
+  }
+}
+
+.BrnhCargo_section {
+  padding-top: 0px;
+
+  // margin-bottom: 200px;
+  // .MuiTableCell-root {
+  //   font-size: 13px !important;
+  //   text-align: left !important;
+  //   padding: 11px;
+  // }
+
+  // .MuiTableContainer-root {
+  //   background-color: #e5f5f3 !important;
+  // }
+
+  // .MuiTableCell-body {
+  //   padding: 8px 8px;
+  // }
+
+  // .dropdown--wrapper .drop--wrapper {
+  //   top: -216px;
+  // }
+  .dropdown--wrapper {
+    .cross--icon {
+      background-color: #e5f5f3;
+      top: 1px;
+      right: 31px;
+      width: 10px;
+      height: 0px;
+    }
+
+    .inp--field {
+      height: 30px;
+      background: #fff;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      padding-right: 34px;
+      padding-left: 8px;
+    }
+
+    .svg-inline--fa {
+      height: 0.8em;
+    }
+
+    .caret--icon {
+      top: 3px;
+      right: 10px;
+    }
+  }
+
+  .input--wrapper {
+    margin-bottom: 0px;
+
+    .input--content {
+      input {
+        height: 26px;
+        width: 64px;
+        text-align: end;
+        padding: 0px 6px;
+      }
+
+      .input--label {
+        top: 7px;
+
+        &.active,
+        &.filled {
+          display: none;
+        }
+      }
+    }
+  }
+
+  button {
+    &:focus {
+      border-color: $primary;
+    }
+  }
+}
+
+.time-container {
+  width: 100%;
+
+  .css-1u3bzj6-MuiFormControl-root-MuiTextField-root {
+    width: 300px;
+  }
+}
+
+.disableBtn {
+  .Mui-disabled {
+    background-color: #f1f1f5 !important;
+    border: 2px solid #a6a8ab !important;
+    color: #a6a8ab !important;
+  }
+}
+
+.myDatePicker fieldset.MuiOutlinedInput-notchedOutline {
+  border-color: green;
+}
+
+.myDatePicker .Mui-focused fieldset.MuiOutlinedInput-notchedOutline {
+  border-color: black;
+}
+
+.scrollBlue {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  /* Track */
+  &::-webkit-scrollbar-track {
+    background: #d9d9d9;
+    border-top-right-radius: 10px;
+  }
+
+  /* Handle */
+  &::-webkit-scrollbar-thumb {
+    background: #0086FF;
+  }
+
+  /* Handle on hover */
+  &::-webkit-scrollbar-thumb:hover {
+    background: #7f7f7f;
+  }
+}
+
+.BranchPageTabContainer {
+  .MuiTabs-scrollButtons.Mui-disabled {
+    opacity: 1;
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+    background-color: grey !important;
+    font-size: 20px;
+    color: white !important;
+    margin-top: 0px;
+  }
+
+  .Mui-disabled {
+    background-color: transparent !important;
+    border: none !important;
+    color: red;
+  }
+
+  .MuiTabs-scrollButtons {
+    opacity: 1;
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+    background-color: #0086ff !important;
+    font-size: 20px;
+    color: white !important;
+    margin-top: 0px
+  }
+
+  .MuiTab-root {
+    letter-spacing: 0em;
+    padding: 10px 15px !important;
+    margin: 0px;
+    color: #444;
+    font-weight: 600;
+
+  }
+
+  .MuiTabs-scrollButtons {
+    font-weight: 900 !important;
+    margin-top: -1px;
+
+    .MuiSvgIcon-root {
+      font-size: x-large !important;
+    }
+  }
+}
+
+//userRoll Rights CSS
+.EditRightsModalDes {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  overflow-y: scroll;
+
+  .EditRightsModal {
+    display: flex;
+    // align-items: center;
+    gap: 8px;
+    padding: 5px 0px;
+
+    .editRightsCheck {
+      display: flex;
+      // align-items: center;
+      gap: 0px;
+      // .MuiCheckbox-root{
+      //   padding: 2px !important;
+      // }
+    }
+
+    .editRightsBox {
+      border-radius: 5px 5px 5px 5px;
+      width: 90%;
+      overflow: hidden;
+
+      .editRightHeading {
+        color: #444;
+        font-size: 14px;
+        font-weight: 500;
+        background-color: #DAEDFE;
+        width: 100%;
+        padding: 5px;
+        padding-left: 10px;
+        // border-radius: 5px 5px 5px 5px;
+      }
+    }
+
+    .insideBox {
+      display: flex;
+      flex-direction: column;
+      // margin-left: 53px;
+      padding-left: 10px;
+    }
+  }
+
+  // .insideBox{
+  //   display: flex;
+  //   flex-direction: column;
+  //   margin-left: 53px;
+  //   padding-left: 10px;
+  //   border: 1px solid #A6A8AB80;
+
+  // }
+}
+
+.LuggageRightsModal {
+  .urrBookRightsMid {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+
+    .URRBookRMidheading {
+      color: #444;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      width: 233px
+    }
+  }
+}
+
+.BookAccQRSpecialRights {
+  .bookAccSpecialleft {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+    justify-content: space-between;
+  }
+
+  .bookAccSpecialMid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+  }
+}
+
+.BranchAndUsrBottomSec {
+
+  // padding: 20px 10px 10px;
+  .dropdown--wrapper .drop--wrapper {
+    top: -216px;
+  }
+}
+
+.userRollRightTable {
+  .input--style {
+    text-align: left;
+    display: flex;
+    height: 25px;
+    width: 100%;
+    padding: 6px;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1 0 0;
+    border-radius: 4px;
+    border: 2px solid #dddddd;
+
+    &:focus {
+      border-color: #0086FF;
+    }
+  }
+}
+
+.ReportBtn {
+  .receiveitembtn {
+    border: 1px #fe5200;
+    border-color: #fe5200;
+    color: #fe5200;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: Uppercase;
+    border: 2px solid #fe5200;
+
+    &:hover {
+      border-color: #fe5200;
+      background-color: #fe5200;
+      color: #fff;
+    }
+
+    &:focus {
+      border-color: black;
+    }
+  }
+
+  .receiveitemExcelBtn {
+    border-color: #fe5200;
+    cursor: pointer;
+    color: #fe5200;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: Uppercase;
+    padding: 10px 15px;
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid #fe5200;
+
+    &:hover {
+      border-color: #fe5200;
+      background-color: #fe5200;
+      color: #fff;
+    }
+
+    &:focus {
+      border-color: black;
+    }
+  }
+
+  .input--style {
+    text-align: left;
+    display: flex;
+    height: 30px;
+    width: 100%;
+    padding: 6px;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1 0 0;
+    border-radius: 4px;
+    border: 2px solid #dddddd;
+
+    &:focus {
+      border-color: #0086FF;
+    }
+  }
+
+  .filter-input {
+    .field {
+      &:focus {
+        border-color: #157AFF;
+      }
+    }
+  }
+}

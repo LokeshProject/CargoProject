@@ -1,0 +1,340 @@
+@import './common//variable.scss';
+
+
+ .model--container.NearestBranchModal{
+    top:10% !important;
+ }
+
+.nearestBranch-ov {
+    display: flex;
+    width: 100%;
+    // margin: 10px;
+    .nearestBranch-ov-left {
+        width: 50%;
+        padding: 10px;
+        padding-right: 5px;
+        .lef-side {
+            display: flex;
+            flex-direction: column;
+            width: "100%";
+
+            .left_dropdowns {
+                display: flex;
+                gap: 20px;
+
+                .MuiPaper-root {
+                    padding: 0;
+                }
+            }
+        }
+
+        .bold {
+            font-weight: $fontBold;
+        }
+
+        .dark {
+            color: $black;
+        }
+
+        .scroll {
+            max-height: 220px;
+            overflow-y: scroll;
+
+        }
+
+        ::-webkit-scrollbar {
+            -webkit-appearance: none;
+            width: 7px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            border-radius: 4px;
+            // background-color: rgba(0, 0, 0, .5);
+            background-color: #0086ff;
+            -webkit-box-shadow: 0 0 1px rgba(244, 30, 30, 0.5);
+        }
+    }
+
+    .nearestBranch-ov-right {
+        width: 50%;
+        padding: 10px;
+        padding-left: 5px;
+        margin-left: 0px;
+        .right-side {
+            display: flex;
+            width: 100%;
+            padding: 0px;
+            padding-top: 6px;
+            .selected-address {
+                width: 90%;
+                height: 45px;
+                padding: 10px;
+                padding-top: 5px;
+                border-radius: 10px;
+                background: $backgrndLightBlue;
+                &-data{
+                    margin-right: 10px;
+                    width: 100%;
+                }
+                p{
+                    background: $backgrndLightBlue !important;
+                }
+            }
+
+            button {
+                width: 10%;
+            }
+        }
+        .branchesList{
+            display: flex;
+            flex-direction: column;
+            margin: 0px;
+            padding: 0px;
+            .Rside-heading{
+                margin-top: 5px;
+                padding: 0px;
+                width: 100%;
+                font-size: 17px;
+                font-weight: 600;
+            }
+            .scroll {
+                max-height: 220px;
+                min-height: 220px;
+                overflow-y: scroll;
+              .lists{
+                width: 97%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                p{
+                    font-size: 14px;
+                    font-weight: 600;
+                    color: $black;
+                    padding-bottom: 10px;
+                    flex-shrink: 0;
+                }
+                .custom-radio-container{
+                    margin: 14px 0px;
+                }
+              }
+            }  
+            .nearBranch-loader{
+                padding-right: 10px;
+                padding-bottom: 10px;
+
+            }        
+    
+            ::-webkit-scrollbar {
+                -webkit-appearance: none;
+                width: 7px;
+            }
+    
+            ::-webkit-scrollbar-thumb {
+                border-radius: 4px;
+                // background-color: rgba(0, 0, 0, .5);
+                background-color: #0086ff;
+                -webkit-box-shadow: 0 0 1px rgba(244, 30, 30, 0.5);
+            }
+        }
+    }
+    .envalidApi{
+        margin: 10px;
+        width: 100%;
+        .envalidApiContent{
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            .message{
+                margin: 2px 0px;
+                font-size: 14px;
+                font-weight: 600;
+            }
+            .okButton{
+                width: 100%;
+                justify-content: end;
+                text-align: right;
+
+            }
+        }
+    }
+}
+
+
+//api key update modal csss
+.APIKeyUpdate{
+    .topSection{
+        display: flex;
+        width: 100%;
+        .topSection-left{
+            width: 50%;
+            padding: 10px;
+            padding-bottom: 2px !important;
+            cursor: pointer;
+        }
+        .topSection-right{
+            width: 50%;
+            padding: 10px;
+            padding-bottom: 2px !important;
+            cursor: pointer;
+        }
+    }
+    .APIKeyFirstTab{
+        display: flex;
+        width: 100%;  
+        .APIKeyUpdate-left{
+            width: 50%;
+            padding: 10px;
+            padding-bottom: 2px !important;
+            .allinputs-label{
+                display: flex;
+                flex-direction: column;
+                .inputs-label{
+                  display: flex;
+                  margin-left: 10px;
+                    margin-top: 5px;
+                  width: 100%;
+                  p {
+                    width: 25%;
+                    font-size: 14px;
+                    font-weight: 400;
+                  }
+                  .inputBox{
+                    width: 75%;
+                    // margin-top: 5px;
+                  }
+                //   align-items: center;
+                //   justify-content: center;
+                }
+    
+            }
+        } 
+        .APIKeyUpdate-right{
+            width: 50%;
+            padding: 10px;
+            padding-bottom: 2px !important;
+            .right-instructions{
+                background: $backgrndLightBlue;
+                margin-left: 10px;
+                margin-right: 10px;
+                margin-top: 5px;
+                padding-left: 7px;
+                padding-top: 7px;
+                padding-bottom: 12px;
+                border-radius: 10px;
+                div{
+                    font-size: 12px;
+                    font-weight: 400;
+                    color: #444444;
+                    margin-top: 11px;
+                    span {
+                        margin-right: 5px;
+                    }
+                }
+            }
+        } 
+    }
+    .APIKeyUpdateBottom{
+        display: flex;
+        width: 100%;
+        align-items: center;
+        .bottom-left{
+            width: 50%;
+            display: flex;
+            margin-left: 20px;
+            span{
+                margin-bottom: 0px !important;
+                font-size: 12px;
+                font-weight: 500;
+                &:nth-child(2){
+                  color: #0086ff;
+                  margin-left: 5px;
+                  font-weight: 600;
+                }
+            }
+        }
+        .bottom-right{
+            width: 50%;
+            text-align: right;
+            button {
+                margin-right: 20px;
+                margin-bottom: 10px;
+            }
+        }
+    }
+    .APIKeySecondTab{
+        .help-box{
+        display: flex;
+        flex-direction: column;
+        .help-section{
+            background: $backgrndLightBlue;
+            border-radius: 10px;
+            margin: 10px 20px;
+            padding: 10px;
+            padding-bottom: 20px;
+            div{
+                font-size: 10px;
+                margin-top: 10px;
+                &:nth-child(1){
+                    color: #0086ff;
+                    font-weight: 600;
+                }
+                &:nth-child(2){
+                    span {
+                        &:nth-child(1){
+                            color: #0086ff;
+                            font-weight: 600;
+                            margin-right: 10px;
+                        }
+                    }
+                }
+                a{
+                    color: #0086ff;
+                }
+                // ma
+            }
+            .list{
+                margin-left: 20px;
+                span{
+                    margin-right: 10px;
+                }
+            }
+        }
+        .help-section-bottum{
+            .bottom-left{
+                width: 50%;
+                display: flex;
+                margin-left: 20px;
+                margin-bottom: 20px;
+                span{
+                    font-size: 12px;
+                    font-weight: 500;
+                    &:nth-child(2){
+                      color: #0086ff;
+                      margin-left: 5px;
+                      font-weight: 600;
+                    }
+                }
+            }
+        }
+      }
+    }
+}
+.UpdateSuccess{
+    .UpdateSuccessContent{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        // display: block;
+        margin: 10px;
+        .message{
+            width: 100%;
+            font-size: 16px;
+            font-weight: 600;
+        }
+        .okButton{
+            width: 100%;
+            display: flex;
+            justify-content: end;
+        }
+    }
+}

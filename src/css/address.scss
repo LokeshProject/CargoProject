@@ -1,0 +1,74 @@
+@import './common/variable.scss';
+
+.pickup-ov{
+	font-size: $small;
+	.css-slo0d8-MuiPaper-root{
+		font-size: $small;
+	}
+	&-left{
+		width: 100%;
+		padding: 10px;
+	}
+	&-right{
+		width: 100%;
+		padding: 10px;
+		.selected-address{
+			width: 100%;
+			padding: 10px;
+			border-radius: 10px;
+			background: $backgrndLightBlue;
+			&-data{
+				margin-right: 10px;
+				width: 100%;
+			}
+			p{
+				background: $backgrndLightBlue !important;
+			}
+		}
+	}
+	&-left{
+		.scroll{
+			max-height: 120px;
+			overflow-y: scroll;
+			
+		}
+		::-webkit-scrollbar {
+			-webkit-appearance: none;
+			width: 7px;
+		}
+		::-webkit-scrollbar-thumb {
+			border-radius: 4px;
+			background-color: rgba(0, 0, 0, .5);
+			-webkit-box-shadow: 0 0 1px rgba(244, 30, 30, 0.5);
+		}
+	}
+	.bold{
+		font-weight: $fontBold;
+	}
+	.dark{
+		color: $black;
+	}
+	.button-oval{
+		background: $white;
+		box-shadow: 1px 1px 0 0 $defBorderBottom;
+		text-transform: none;
+		font-size: $smaller;
+	}
+	.how-to-reach{
+		width: 100%;
+		label{
+			font-weight: $fontBold;
+			font-size: $small;
+		}
+		textarea{
+			font-size: $small;
+		}
+	}
+	.css-1d3z3hw-MuiOutlinedInput-notchedOutline{
+		border-style: solid !important;
+		
+	}
+	.textarea{
+		margin-bottom: 10px;
+	}
+}

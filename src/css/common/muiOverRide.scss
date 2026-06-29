@@ -1,0 +1,9 @@
+@import './variable.scss';
+button.Mui-disabled{
+	background-color:  $disabledInput !important;
+	border: 2px solid $defborderColor !important;
+	color: $defborderColor !important;
+}
+button.MuiButtonBase-root.MuiButtonGroup-grouped{
+	border-color: unset !important;
+}

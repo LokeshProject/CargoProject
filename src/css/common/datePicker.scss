@@ -1,0 +1,211 @@
+@import '../common/variable.scss';
+.CalendarMonthGrid__horizontal{
+  overflow: hidden;
+}
+.input--container {
+  .input--content--datepicker {
+    position: relative;
+
+    & .disable {
+      background: $disabledInput;
+    }
+  }
+  .cal--icon {
+    position: absolute;
+    top: 10px;
+    right: 8px;
+    pointer-events: none;
+    z-index: 1;
+    &.left{
+      left:8px;
+    }
+  }
+  .date--label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: $black;
+    font-size: 15px;
+    font-weight: 500;
+    pointer-events: none;
+    transition: 0.1s linear;
+
+    &.active {
+      top: -7px;
+      left: 10px;
+      background: $white;
+      padding: 0 3px;
+      font-size: 13px;
+      color: $themeColor;
+    }
+
+    &.filled {
+      top: -7px;
+      left: 10px;
+      background: $white;
+      padding: 0 3px;
+      font-size: 12px;
+      color: $text;
+    }
+    .star{
+      margin-left:4px;
+      color:red;
+      font-size:14px;
+    }
+  }
+  &.date-picker{
+    .cal--icon{
+      color: $themeColor;
+    }
+  }
+}
+
+.SingleDatePickerInput {
+  background: transparent;
+}
+.DateInput__block {
+  background: transparent;
+}
+.DateInput_input {
+  width: 100%;
+  color: $text;
+  font-size: 14px;
+  border: 2px solid $defborderColor;
+  font-weight: 400;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  border-radius: 6px;
+  padding: 6px 10px 7px 27px;
+  &:focus {
+    border: 2px solid $themeColor;
+  }
+}
+.DateInput_fang.DateInput_fang_1 {
+  display: none;
+}
+.SingleDatePicker_picker {
+  margin-top: -25px;
+}
+
+.input--content--datepicker-mobile {
+  .SingleDatePicker_picker,
+  .SingleDatePicker_picker__directionLeft,
+  .SingleDatePicker_picker__directionRight {
+    left: 0 !important;
+    right: auto !important;
+    transform: none !important;
+    top: calc(100% - 0px) !important;
+    margin-top: 0 !important;
+  }
+
+  .DayPicker,
+  .DayPicker__horizontal,
+  .DayPicker_transitionContainer,
+  .DayPicker_transitionContainer__horizontal,
+  .DayPicker_focusRegion,
+  .DayPicker_calendarInfo__horizontal,
+  .DayPicker_wrapper__horizontal,
+  .CalendarMonth,
+  .CalendarMonth_table,
+  .DayPicker_weekHeader {
+    width: auto !important;
+  }
+
+  .CalendarDay {
+    font-size: 13px;
+  }
+}
+tr{
+  .CalendarDay__default {
+    border: 0;
+    border-radius: 50%;
+    &:focus-visible{
+      outline: none;
+      background:$calenderHover;
+    }
+    &:hover{
+      border: none;
+      background: $defborderColor;
+    }
+  }
+  .CalendarDay__selected{
+    &:focus-visible{
+      outline: none;
+      background:$themeColor;
+    }
+  }
+}
+
+
+
+.DayPickerNavigation_button__default {
+  border: 1px solid $defborderColor;
+  background-color: $white;
+  color: $text;
+}
+
+.DayPickerNavigation_button__horizontal {
+  border-radius: 0;
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  top: 25px;
+  border-color: transparent transparent  $text;
+  border-width: 2px;
+  outline: 0;
+  svg {
+    display: none;
+  }
+}
+.CalendarDay__selected,
+.CalendarDay__selected:active,
+.CalendarDay__selected:hover {
+  background: $themeColor;
+  border-color: $themeColor;
+  border: 0;
+  border-radius: 50%;
+}
+.CalendarMonth_table tr td:nth-child(6),
+.CalendarMonth_table tr td:nth-child(7) {
+  font-weight: 700;
+}
+.CalendarDay__blocked_out_of_range,
+.CalendarDay__blocked_out_of_range:active,
+.CalendarDay__blocked_out_of_range:hover {
+  background: $white;
+  border: none;
+}
+.DayPickerNavigation_leftButton__horizontal,
+.DayPickerNavigation_leftButton__horizontalDefault {
+  border-width: 0 2px 2px 0;
+  border-color: $text;
+  transform: rotate(135deg);
+  &:hover ,&:focus{
+    border-width: 0 2px 2px 0;
+    border-color: $themeColor;
+  }
+}
+.DayPickerNavigation_rightButton__horizontal,
+.DayPickerNavigation_rightButton__horizontalDefault {
+  border-width: 0 2px 2px 0;
+  border-color: $text;
+  transform: rotate(-45deg);
+  &:hover ,&:focus{
+    border-width: 0 2px 2px 0;
+    border-color: $themeColor;
+  }
+}
+
+.CalendarDay {
+  box-sizing: border-box;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.fa-calendar-day {
+  height: 17px !important;
+  width: 17px !important;
+}

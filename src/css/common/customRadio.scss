@@ -1,0 +1,55 @@
+@import './variable.scss';
+.custom-radio-container {
+	margin: 20px 0;
+	display: flex;
+	cursor: pointer;
+	user-select: none;
+	font-size: $medium;
+	.radio-outer-circle {
+		width: 14px;
+		height: 14px;
+		min-width: 14px;
+		min-height: 14px;
+		border: 2px solid $themeColor;
+		border-radius: 50%;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-right: 12px;
+		transition: all 0.1s linear;
+		&:focus{
+			border: 2px solid green;
+		}
+		&:focus-visible{
+			outline: green;
+		}
+		.radio-inner-circle {
+			width: 8px;
+			height: 8px;
+			border-radius: 50%;
+			background-color: $themeColor;
+			transition: all 0.1s linear;
+		}
+		.unselected-circle {
+			width: 0;
+			height: 0;
+		}
+	}
+	.unselected {
+		border: 2px solid $text;
+	}
+	.radio-text{
+		font-weight: $fontMedium;
+		.text-head{
+			color: $text;
+			font-size: $small;
+			font-weight: $fontMedium;
+			line-height: 1;
+		}
+		.text-body{
+			color:$lightText;
+			font-size: $smaller;
+			margin-top: 10px;
+		}
+	}
+}

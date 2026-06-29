@@ -1,0 +1,32 @@
+
+// .gstInvoice {
+//     margin: 0;
+//     padding: 0;
+//     letter-spacing: 0.02em;
+//     line-height: 20px;
+//     font-family: "Roboto", sans-serif;
+//   }
+
+  @media print {
+    @page {
+      size: A4;
+    }
+
+    .gstInvoice,
+    .gstInvoice * {
+      visibility: hidden;
+    }
+
+    #section-to-print,
+    #section-to-print * {
+      visibility: visible;
+    }
+
+    #section-to-print {
+      position: absolute;
+      left: 20px;
+      top: 0;
+      height: 100%;
+      width: 100%;
+    }
+  }

@@ -1,0 +1,19 @@
+@import '../common/variable.scss';
+
+.header-mobile {
+	display: flex;
+	background: $themeColor;
+	color: $white;
+	align-items: center;
+	height: 65px;
+
+	.header-back {
+		padding: 20px;
+	}
+
+	.header-Label {
+		padding: 20px 20px 20px 0;
+		font-size: 20px;
+		font-weight: bold;
+	}
+}

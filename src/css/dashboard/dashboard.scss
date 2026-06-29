@@ -1,0 +1,306 @@
+.dashboard {
+    background-color: #f1f1f1 !important;
+
+    * {
+        font-family: 'Inter', sans-serif !important;
+        letter-spacing: 0.24px;
+    }
+
+    &-controls {
+        width: 100%;
+    }
+
+    &-body {
+        padding: 10px 15px;
+        background-color: #f1f1f1 !important;
+    }
+
+    &-section {
+        width: 100%;
+        background: transparent !important;
+        margin-bottom: 15px !important;
+        gap: 15px;
+    }
+
+    &-card {
+        border-radius: 10px;
+        background-color: #fff;
+        overflow: hidden;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        width: 100%;
+
+        .pie-chart {
+            width:530px;
+            display: flex;
+            flex-shrink: 0;
+        }
+    }
+    &-box{
+        width: 100%;
+        padding: 24px;
+    }
+    .info-box {
+        width: calc(100% - 480px);
+        border-right: 1px solid #ccc;
+    }
+
+    &-info {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        background: #ccc;
+        gap: 1px;
+
+        &-title {
+            font-weight: 500;
+            border-bottom: 1px solid #ccc;
+            border-top: 1px solid #ccc;
+            padding: 0 10px;
+        }
+
+        .grid-item {
+            background: #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    }
+
+}
+
+.pie-chart-component {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 15px;
+    gap: 24px;
+
+    .recharts-responsive-container {
+        position: relative;
+        flex-shrink: 0;
+        .recharts-tooltip-wrapper {
+            z-index: 100 !important;
+        }
+    }
+
+    .pie-top-box-0 {
+        width: 100%;
+    }
+
+    .pie-bottom-box-0 {
+        position: relative;
+        width: fit-content
+    }
+
+    .pie-bottom-box-1 {
+        position: relative;
+        width: 80%;
+    }
+
+}
+
+.toggle-container {
+    position: relative;
+    width: 100%;
+    height: 32px;
+    background: #e0f0ff;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.toggle-container button {
+    flex: 1;
+    z-index: 2;
+    border: none;
+    background: transparent;
+    color: black;
+    font-weight: 500;
+    font-size: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    text-transform: uppercase;
+    padding: 0 15px;
+    letter-spacing: 0.24px;
+}
+
+.toggle-container button.active {
+    color: #fff;
+    font-weight: 600;
+}
+
+.slider {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    border-radius: 20px;
+    background-color: #007bff;
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.slider.button1 {
+    transform: translateX(0%);
+}
+
+.slider.button2 {
+    transform: translateX(100%);
+}
+.recharts-brush > rect {
+    height: 1px !important;
+    fill: #ccc !important;
+}
+
+.recharts-brush > rect.recharts-brush-slide {
+    height: 2px !important;
+    fill: #000 !important;
+}
+
+.recharts-brush-traveller{
+    &:focus{
+        outline: none !important;
+        stroke: red;
+        stroke-width: 2px;
+        rx: 5;
+        ry: 5;
+    }
+    rect {
+        width: 10px !important;
+        height: 10px !important;
+        fill: #0086FF !important;
+        rx: 5;
+        ry: 5;
+        transform: translateY(-4px);
+    }
+} 
+.bar-chart-legend {
+    position: absolute;
+    right: 0;
+    bottom: -45px;
+    gap: 20px;
+    display: flex;
+}
+
+.chart-scrollbar {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    position: relative;
+    height: 100%;
+    background-color: transparent;
+}
+
+.chart-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.custom-scrollbar {
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background: #88c6fc;
+    border-radius: 4px;
+    margin-top: 4px;
+    cursor: pointer;
+    bottom: 0px;
+}
+
+.custom-scrollbar-thumb {
+    position: absolute;
+    height: 100%;
+    background: #bbe5f3b8;
+    border-radius: 6px;
+    width: 60px;
+    left: 0;
+    height: 10px;
+    top: -4px;
+    &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 40px;
+        height: 10px;
+        background: #0086FF;
+        border-radius: 4px;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+    }
+}
+
+@media (min-width: 359px) and (max-width: 750px)  {
+    .dashboard{ 
+        &-controls{
+        .dashboard-branch{
+            width: 170%;
+            flex-grow: 2;
+        }
+        .input--container {
+             width: 170%;
+            flex-grow: 2;
+        }
+        #generateDiv{
+             width: 89% ;
+        }
+        }
+        &-section {
+            display: flex !important;
+            flex-direction: column !important;
+        }
+        &-info {
+            // grid-template-columns: repeat(2, 1fr) !important;
+            display: flex !important;
+            width: 100vw !important;
+            flex-direction: column !important;
+            &-title {
+                width: 100vw !important;
+                font-size: 16px !important;
+                line-height: 35px !important;
+            }
+            .grid-item {
+                padding: 20px 40px 20px 20px !important;
+            }
+        }
+        &-box{
+            padding: 20px 2px !important;
+            font-size: 12px !important;
+            button{
+                padding: 4px 5px !important;
+            }
+        }
+
+        .pie-legend-container{
+            flex-direction: column;
+        }
+    }
+    .bar-chart-legend {
+        gap: 0px !important;
+        margin-top: 20px !important;
+    }
+    .pie-chart{
+        width: 100% !important;
+    }
+    .pie-chart-component{
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media (min-width: 751px) and (max-width: 1024px)  {
+    .dashboard{ 
+    &-section {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+     &-info {
+        grid-template-columns: repeat(4, 1fr) !important;
+        &-title {
+            width: 100vw !important;
+        }
+     }
+    }
+}

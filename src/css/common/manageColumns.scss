@@ -1,0 +1,234 @@
+.job-card-modal {
+    height: calc(100% - 62px);
+
+    form {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .drop--wrapper {
+        position: relative;
+        margin: 10px;
+        height: 45px;
+        outline: none;
+        font-size: 16px;
+        color: #000;
+        font-weight: 500;
+        padding: 0;
+
+        input {
+            border: 1px solid #a6a8ab !important;
+            border-radius: 6px;
+            padding: 10px 55px 10px 10px !important;
+            border: 0;
+            width: 100%;
+            padding: 13px 0;
+            outline: none;
+            font-size: 14px;
+            color: #000;
+
+            &:focus {
+                border-color: #0086ff !important;
+            }
+        }
+
+        // input:focus{
+        // }
+
+        .search--icon {
+            position: absolute;
+            top: 9px;
+            right: 10px;
+        }
+
+    }
+
+    .jobCard-button {
+        display: flex;
+        padding: 10px;
+        justify-content: space-between;
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+
+        .dashed--btn {
+            background: #fff;
+            border: 2px solid #fe5200;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-transform: uppercase;
+            color: #fe5200;
+            padding: 10px 15px;
+            font-size: 14px;
+            letter-spacing: 0.03rem;
+            border-radius: 6px;
+            font-weight: 500;
+            cursor: pointer;
+            margin: 0 10px;
+            margin: 0;
+            text-transform: uppercase;
+          
+            &:hover {
+              color: #fff;
+              background: #fe5200;
+            }
+          }
+        .search--btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #fe5200;
+            text-transform: uppercase;
+            color: #fff;
+            padding: 10px 20px;
+            font-size: 16px;
+            letter-spacing: 0.03rem;
+            border-radius: 4px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-right: 12px;
+            margin: 0 10px;
+            text-transform: uppercase;
+            margin: 0;
+            &:hover {
+              background: #fe5200;
+            }
+          }
+    }
+
+    .status-container {
+        max-height: calc(100% - 115px);
+        overflow-y: scroll;
+        margin-bottom: 60px;
+
+        .status-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px;
+        }
+
+        .status-name {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+
+            & .MuiSvgIcon-root {
+                margin-right: 5px;
+                cursor: pointer;
+            }
+        }
+    }
+
+    .purchase--order--form--wrapper {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        margin: 5px;
+        // border:1px solid red;
+
+        .input--wrapper {
+            flex-wrap: wrap;
+            padding: 10px;
+            border-bottom: none;
+
+            .input--container {
+                width: 12%;
+            }
+
+            div.input--container {
+                &:nth-child(3) {
+                    width: 15%;
+                }
+
+                &:nth-child(4) {
+                    width: 16%;
+                }
+
+                &:nth-child(5) {
+                    width: 17%;
+                }
+
+                &:nth-child(6) {
+                    width: 20%;
+                }
+            }
+
+            .checkbox {
+                display: flex;
+                justify-content: center;
+            }
+
+            .date--input {
+                width: 13%;
+            }
+        }
+
+        .po--address--tnc--wrapper {
+            width: 100%;
+            background-color: #f0ebeb;
+            display: flex;
+            flex-direction: row;
+            margin: 10px 0;
+            padding: 10px;
+
+            .field--address--wrapper {
+                display: flex;
+                flex: 1;
+                position: relative;
+
+                .field--heading--wrapper {
+                    padding: 10px;
+                    display: flex;
+                    flex: 1;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+                    // border: 1px solid red;
+                    position: relative;
+
+                    .icon--wrapper {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        position: absolute;
+                        right: 10px;
+                        padding-top: 10px;
+                        height: 100%;
+                        font-size: 1.5em;
+                    }
+
+                    .down {
+                        padding-top: 0px;
+                        top: -0.25em
+                    }
+                }
+
+                .field--content--wrapper {
+                    // border:1px solid red;
+                    position: absolute;
+                    bottom: 45px;
+                    z-index: 110;
+                    background-color: #ffffff;
+                    width: 200%;
+                }
+
+                .address {
+                    left: 0px;
+                }
+
+                .tnc {
+                    right: 0px;
+                    width: 300%;
+                }
+            }
+        }
+    }
+
+    .btn--wrapper {
+        justify-content: flex-end;
+        border-top: 1px solid #ddd;
+    }
+}

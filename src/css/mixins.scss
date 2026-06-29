@@ -1,0 +1,99 @@
+@mixin flexbox {
+    display: flex;
+}
+
+@mixin justify-content($value: flex-start) {
+    @include flexbox;
+    justify-content: $value;
+}
+
+@mixin align-items($value: stretch) {
+    @include flexbox;
+    align-items: $value;
+}
+
+@mixin flex-center {
+    @include flexbox;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin justify-align($justify: space-between, $align: center) {
+    @include flexbox;
+    justify-content: $justify;
+    align-items: $align;
+}
+
+@mixin ellipsis {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+
+@mixin scale($ratio...) {
+    -webkit-transform: scale($ratio);
+        -ms-transform: scale($ratio); // IE9 only
+         -o-transform: scale($ratio);
+            transform: scale($ratio);
+  }
+
+@mixin transform($transforms) {
+	-webkit-transform: $transforms;
+	-moz-transform: $transforms;
+	-ms-transform: $transforms;
+	transform: $transforms;
+}
+
+@mixin scale($ratio...) {
+    -webkit-transform: scale($ratio);
+        -ms-transform: scale($ratio); // IE9 only
+         -o-transform: scale($ratio);
+            transform: scale($ratio);
+  }
+
+@mixin transition($content) {
+            transition: $content; 
+            -moz-transition: $content; 
+            -webkit-transition: $content;
+            -o-transform: $content;
+  }
+
+// Rotate
+@mixin rotate ($deg) { 
+	@include transform(rotate(#{$deg}deg));
+}
+
+
+// Opening and closing motion for conditional fieldset
+@-webkit-keyframes conditionalOpen {
+    from { transform: scaleY(0) }
+    to { transform: scaleY(1) }
+}
+@-moz-keyframes conditionalOpen {
+    from { transform: scaleY(0) }
+    to { transform: scaleY(1) }
+}
+@keyframes conditionalOpen {
+    from { transform: scaleY(0) }
+    to { transform: scaleY(1) }
+}
+
+@-webkit-keyframes conditionalClose {
+    from { transform: scaleY(1) }
+    to { transform: scaleY(0) }
+}
+@-moz-keyframes conditionalClose {
+    from { transform: scaleY(1) }
+    to { transform: scaleY(0) }
+}
+@keyframes conditionalClose {
+    from { transform: scaleY(1) }
+    to { transform: scaleY(0) }
+}
+
+@mixin animation($val) {
+    -webkit-animation: $val;
+    -moz-animation: $val;
+    animation: $val;
+}

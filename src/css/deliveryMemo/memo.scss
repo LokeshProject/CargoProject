@@ -1,0 +1,93 @@
+@import '../common/variable.scss';
+@import '../variables';
+
+.delivery-memo {
+	background: $backgrndLightBlue;
+	height: calc(100vh - 52px);
+
+	&-tabs {
+		button {
+			font-size: $small;
+
+			&:focus {
+				border-width: 0px;
+			}
+		}
+	}
+
+	.input--container {
+		.cal--icon.left {
+			color: $primary;
+		}
+	}
+	.dropdown--wrapper .inp--field{
+		font-size: 12px;
+		padding: 0 0 0 4px ;
+	}
+	&-bottom{
+		.dropdown--wrapper .drop--wrapper {
+			top: -208px;
+		}
+	}
+
+	&-bottom {
+		height: 75px;
+	}
+	.input--content {
+		.disable {
+			background-color: #f1f1f1;
+			border: 1px solid #f1f1f1;
+
+			&::placeholder {
+				color: #ccc;
+			}
+		}
+	}
+
+}
+.excel-button{
+	pointer-events: none;
+	text-transform: uppercase;
+	color: inherit;
+	font-weight: inherit;
+	padding: 0;
+	display: none;
+}
+#del-memo-normal-table {
+	.dropdown--wrapper .inp--field{
+		font-size: 12px !important;
+		padding: 0 0 0 4px ;
+	}
+}
+#delivery-memo-tbl-two{
+	.dropdown--wrapper .inp--field{
+		font-size: 12px !important;
+		padding: 0 0 0 4px ;
+	}
+}
+.filter-box {
+	align-items: center;
+	display: flex;
+
+	.field {
+		display: inline-block;
+		border: 1px solid #ccc;
+		padding: 3px;
+		border-radius: 4px;
+		margin-right: 4px;
+
+		&.disabled {
+			background-color: #f1f1f1;
+			border: 1px solid #f1f1f1;
+
+			&::placeholder {
+				color: #ccc;
+			}
+		}
+	}
+
+	svg {
+		color: $disabledInputColor;
+		font-size: 14px;
+	}
+}

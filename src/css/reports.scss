@@ -1,0 +1,211 @@
+@import './common/variable.scss';
+
+.reports {
+  font-size: $small;
+  color: $text;
+
+  .reports-heading {
+    border-bottom: 1px solid $defBorderBottom;
+    background: #e5f3ff;
+
+    &-h5 {
+      display: flex;
+      width: 100%;
+      padding: 8px 16px;
+      padding-left: 0px;
+      align-items: center;
+      gap: 8px;
+      color: #444;
+      font-family: Roboto;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 16px;
+      letter-spacing: 0.24px;
+      background: #e5f3ff;
+    }
+  }
+
+  .light-bg {
+    background-color: $backgrndLightBlue;
+    font-size: $small;
+  }
+
+  .radio-wrap {
+    color: $text;
+    font-weight: $fontBold;
+
+    .radio-label {
+      align-items: center;
+    }
+  }
+}
+
+.selcheck {
+  color: $themeColor;
+}
+
+.unselcheck {
+  color: $text;
+}
+
+.scroll {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  /* Track */
+  &::-webkit-scrollbar-track {
+    background: #d9d9d9;
+    border-top-right-radius: 10px;
+  }
+
+  /* Handle */
+  &::-webkit-scrollbar-thumb {
+    background: #7f7f7f;
+  }
+
+  /* Handle on hover */
+  &::-webkit-scrollbar-thumb:hover {
+    background: #7f7f7f;
+  }
+}
+
+.reportButtons {
+  .receiveitembtn {
+    border: 1px #fe5200;
+    border-color: #fe5200;
+    color: #fe5200;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: Uppercase;
+    border: 2px solid #fe5200;
+
+    &:hover {
+      border-color: #fe5200;
+      background-color: #fe5200;
+      color: #fff;
+    }
+
+    &:focus {
+      border-color: #000;
+    }
+  }
+
+  .receiveitemExcelBtn {
+    border-color: #fe5200;
+    cursor: pointer;
+    color: #fe5200;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: Uppercase;
+    padding: 10px 15px;
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid #fe5200;
+
+    &:hover {
+      border-color: #fe5200;
+      background-color: #fe5200;
+      color: #fff;
+    }
+
+    &:focus {
+      border-color: #000;
+    }
+  }
+}
+
+.scrollBlue {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  /* Track */
+  &::-webkit-scrollbar-track {
+    background: #d9d9d9;
+    border-top-right-radius: 10px;
+  }
+
+  /* Handle */
+  &::-webkit-scrollbar-thumb {
+    background: #0086FF;
+    ;
+  }
+
+  /* Handle on hover */
+  &::-webkit-scrollbar-thumb:hover {
+    background: #7f7f7f;
+  }
+}
+
+
+
+.BusAndCargo {
+  padding-top: 0px;
+
+  .dropdown--wrapper {
+    .cross--icon {
+      background-color: #e5f5f3;
+      top: 1px;
+      right: 31px;
+      width: 10px;
+      height: 0px;
+    }
+
+    .inp--field {
+      height: 28px;
+      background: #fff;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      padding-right: 34px;
+      padding-left: 8px;
+    }
+
+    .svg-inline--fa {
+      height: 0.8em;
+    }
+
+    .caret--icon {
+      top: 3px;
+      right: 10px;
+    }
+  }
+
+  .input--wrapper {
+    margin-bottom: 0px;
+
+    .input--content {
+      input {
+        height: 24px;
+        width: 64px;
+        text-align: end;
+        padding: 0px 6px;
+        font-size: 12px;
+      }
+
+      .input--label {
+        top: 7px;
+
+        &.active,
+        &.filled {
+          display: none;
+        }
+      }
+    }
+  }
+
+  button {
+    &:focus {
+      border-color: $primary;
+    }
+  }
+}
+
+.vehicle-wise-table-box{
+  th,td{
+    padding: 6px 16px;
+  }
+}

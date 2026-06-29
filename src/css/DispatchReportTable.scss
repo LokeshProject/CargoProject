@@ -1,0 +1,32 @@
+#xls-button{
+		font-weight: bold;
+		cursor: pointer;
+	    justify-content: center;
+		align-items: center;
+		color:  #0086FF;
+		margin-left: -4px;
+}
+.excelIcon{
+	height: 16px;
+	color: #0086FF;
+}
+#dispatchReportManageColumn {
+	border: 1px solid #0086FF;
+	// padding: 10px 15px;
+	border-radius: 5px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #0086FF;
+	cursor: pointer;
+
+	&.first_dropdown {
+		min-width: 150px;
+		min-height: 10px;
+	}
+
+	// &.second_dropdown {
+	// 	min-width: 200px;
+	// 	padding: 12px 15px;
+	// }
+}

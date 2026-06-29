@@ -1,0 +1,19 @@
+version 0.2
+
+phases:
+  install:
+    commands:
+      - echo Installing 
+  pre_build:
+    commands:
+      - echo Installing Dependencies...
+      - npm install
+  build:
+    commands:
+      - echo Building....
+      - npm build
+artifacts:
+  files:
+    - "**/*"
+    discard-paths: no
+    base-directory: build

@@ -1,0 +1,249 @@
+@import './common/variable.scss';
+
+.header {
+  @extend %flex;
+  justify-content: space-between;
+  background-color: $primary;
+  height: 5rem;
+  padding: 0.5rem 2.5rem;
+
+  &_section {
+    @extend %flex-center;
+    height: 100%;
+
+    img {
+      height: 90%;
+    }
+
+    &.headText {
+      @extend %flex-center;
+      color: $white;
+      font-size: $xl;
+      font-weight: bolder;
+
+      .verticalLine {
+        height: 60%;
+        width: 0.2rem;
+      }
+    }
+  }
+
+  &-nav {
+    .header-toolbar {
+      button {
+        align-self: stretch;
+        font-size: $medium;
+        text-transform: none;
+
+        &:hover {
+          background: unset;
+        }
+
+        &:focus {
+          background: $themeBold;
+        }
+      }
+
+      .profile-button {
+        .updown {
+          color: $white;
+          width: 11px;
+        }
+      }
+      .slick-prev {
+        left: -20px;
+        background: #fff;
+        width: 30px;
+        color: #0086ff;
+        height: 30px;
+        border-radius: 50px;
+        font-size: 20px;
+      }
+  
+  
+      .slick-next {
+        right: -20px;
+        background: #fff;
+        width: 30px;
+        color: #0086ff;
+        height: 30px;
+        border-radius: 50px;
+        font-size: 20px;
+      }
+    }
+
+    #menu-toggle {
+      display: none;
+    }
+
+    .menu-button-container {
+      height: 30px;
+      width: 30px;
+      display: flex;
+      cursor: pointer;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin-right: $paddingSmall;
+    }
+
+    .menu-button,
+    .menu-button::before,
+    .menu-button::after {
+      display: block;
+      background-color: #fff;
+      position: absolute;
+      height: 4px;
+      width: 30px;
+      transition: transform 400ms cubic-bezier(0.23, 1, 0.32, 1);
+      border-radius: 2px;
+    }
+
+    .menu-button::before {
+      content: '';
+      margin-top: -8px;
+    }
+
+    .menu-button::after {
+      content: '';
+      margin-top: 8px;
+    }
+
+    #menu-toggle:checked + .menu-button-container .menu-button::before {
+      margin-top: 0px;
+      transform: rotate(405deg);
+    }
+
+    #menu-toggle:checked + .menu-button-container .menu-button {
+      background: rgba(255, 255, 255, 0);
+    }
+
+    #menu-toggle:checked + .menu-button-container .menu-button::after {
+      margin-top: 0px;
+      transform: rotate(-405deg);
+    }
+  }
+}
+.menu-section {
+  width: 300px;
+  height: 93%;
+  transition: all 400ms;
+  position: fixed;
+  z-index: 400;
+  // top: 52px;
+  background: $white;
+  box-shadow: 1px 0px 3px -1px $defborderColor;
+
+  .menu {
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    & > li {
+      display: flex;
+      justify-content: start;
+      margin: 0;
+      padding: 0.6em 0 0.6em 20px;
+      width: 100%;
+      color: black;
+      font-size: 17px;
+      background-color: $white;
+      &:hover {
+        cursor: pointer;
+        background-color: #bfd7ed;
+      }
+    }
+    h3 {
+      font-size: 17px;
+      margin-bottom: 0;
+    }
+    .space{
+        // margin-top: -10px;
+        padding-left: 20px;
+
+        
+    }
+    li{
+        &:hover {
+            cursor: pointer;
+            background-color: #bfd7ed;
+          }
+    }
+    .list--container {
+      font-size: 17px;
+      display: flex;
+      height: 598px;
+      flex-direction: column;
+      overflow-y: scroll;
+      gap: 20px;
+      &::-webkit-scrollbar-track {
+        border-radius: 8px;
+    }
+  
+    &::-webkit-scrollbar {
+        height: 4px;
+        width: 8px;
+    }
+  
+    &::-webkit-scrollbar-thumb {
+        background-color: lightgray;
+        border-radius: 8px;
+        border: 2px solid lightgray;
+    }
+    }
+    .forwardIosIcons {
+      padding-left: 67%;
+      font-size: 17px;
+      font-weight: 400;
+    }
+    .acountingForwardIosIcons{
+      padding-left: 38%;
+      font-size: 17px;
+      font-weight: 400;
+    }
+    .mtplMasterForwardIosIcons{
+      padding-left: 52%;
+      font-size: 17px;
+      font-weight: 400;
+    }
+    #backIcons {
+      padding-right: 10px;
+    }
+  }
+
+  #menu-toggle ~ .menu li {
+    height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    transition: height 400ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  #menu-toggle:checked ~ .menu li {
+    border: 1px solid $defBorderBottom;
+    height: 2.5em;
+    padding: 0.5em;
+    transition: height 400ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+}
+.menu-section{
+top:52px;
+}
+
+@media (min-width: 359px) and (max-width: 750px)  {
+    .header{
+     &-nav {
+    .header-toolbar {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      font-size: 12px !important;
+      .header-partOne, .header-partTwo{
+        display: flex;
+        justify-content: space-between;
+        flex-grow: 2;
+        align-items: center;
+      }
+    }
+  } 
+    }
+}

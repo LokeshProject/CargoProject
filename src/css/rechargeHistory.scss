@@ -1,0 +1,20 @@
+.recharge-button {
+    background-color: #FFECE4; /* Light peach background */
+    color: #FF5722; /* Orange text color */
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-family: Arial, sans-serif; /* Consistent font style */
+    text-transform: uppercase;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 10px; /* Optional: Add rounded corners */
+    outline: none;
+  }
+  
+  .recharge-button:hover {
+    background-color: #FFD9C5; /* Slightly darker peach on hover */
+    transition: background-color 0.3s ease;
+  }
+  
+  

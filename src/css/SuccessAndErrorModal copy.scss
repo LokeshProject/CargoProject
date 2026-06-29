@@ -1,0 +1,87 @@
+.SuccessfullModal {
+    display: flex;
+    min-width: 300px;
+    padding: 32px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    border-radius: 10px;
+    background: #AAE8AA;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.20);
+
+    .title {
+        color: #008000 !important;
+        text-align: center !important;
+        font-size: 16px !important;
+        font-style: normal !important;
+        font-weight: 700 !important;
+        line-height: 24px !important;
+        letter-spacing: 0.32px !important;
+        white-space: pre-line !important;
+    }
+
+    .button {
+        display: flex !important;
+        width: 200px !important;
+        height: 40px !important;
+        padding: 14px 24px !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 10px !important;
+        border-radius: 6px !important;
+        background: #008000 !important;
+        color: #FFF !important;
+        font-family: Roboto;
+        font-size: 16px !important;
+        font-style: normal;
+        font-weight: 600 !important;
+        line-height: 20px !important;
+        letter-spacing: 0.32px !important;
+        text-transform: uppercase !important;
+    }
+}
+
+.errorModal {
+    display: flex;
+    min-width: 300px;
+    padding: 32px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    border-radius: 10px;
+    background: #EEE;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.20);
+
+    .title {
+        color: #F05924 !important;
+        text-align: center !important;
+        font-size: 16px !important;
+        font-style: normal !important;
+        font-weight: 700 !important;
+        line-height: 24px !important;
+        letter-spacing: 0.32px !important;
+        white-space: pre-line !important;
+    }
+
+    .button {
+        display: flex !important;
+        width: 200px !important;
+        height: 40px !important;
+        padding: 14px 24px !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 10px !important;
+        border-radius: 6px !important;
+        background: #F05924 !important;
+        color: #FFF !important;
+        font-family: Roboto;
+        font-size: 16px !important;
+        font-style: normal;
+        font-weight: 600 !important;
+        line-height: 20px !important;
+        letter-spacing: 0.32px !important;
+        text-transform: uppercase !important;
+    }
+}

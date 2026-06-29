@@ -1,0 +1,486 @@
+.generalSetting {
+  padding: 10px 24px;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 24px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  gap:10px;
+  flex-wrap: wrap;
+
+  .generalSettingBtn {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    border-radius: 30px;
+
+    &:hover {
+      background-color: #0086ff;
+      color: white;
+    }
+  }
+
+  .active {
+    background-color: #0086ff;
+    color: white;
+  }
+}
+
+.standard-rate-dropdown {
+  .dropdown--wrapper {
+    .caret--icon {
+      background-color: #e5f5f3;
+      top: 3px;
+      right: 7px;
+      width: 10px;
+      height: 0px;
+    }
+
+    .inp--field {
+      height: 30px;
+      background: #fff;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      padding: 0 6px;
+      border-width: 1px;
+
+      &.disable {
+        background: #f1f1f5;
+        border: 1px solid #f1f1f1;
+        color: unset;
+      }
+    }
+  }
+
+  .input--wrapper {
+    margin: 6px 0 0;
+
+    .input--content {
+      input {
+        height: 30px;
+      }
+    }
+  }
+}
+
+.bookingPageTabContainer {
+  padding: 0px 22px;
+
+  .MuiTab-root {
+    letter-spacing: 0em;
+    padding: 17px 15px !important;
+    margin: 0px;
+    color: #444;
+    font-weight: 600;
+  }
+
+  .MuiTabs-scrollButtons {
+    font-weight: 900 !important;
+    margin-top: -1px;
+
+    .MuiSvgIcon-root {
+      font-size: x-large !important;
+    }
+  }
+}
+
+.valuationbtn {
+  &.gobtn-primary {
+    background: $searchbtnColor;
+    text-transform: uppercase;
+    color: $white;
+    padding: 6px $paddingLarge;
+    font-size: $large;
+    letter-spacing: 0.03rem;
+    border-radius: $btnborderRadius;
+    font-weight: $fontMedium;
+    cursor: pointer;
+
+    &:hover {
+      background: $btnhoverColor;
+    }
+  }
+
+  &.add-btn {
+    background: $searchbtnColor;
+    margin: 0px 10px;
+    font-size: $medium;
+    letter-spacing: 2px;
+    cursor: pointer;
+
+    &:hover {
+      background: $btnhoverColor;
+    }
+  }
+
+  &.cancel-btn {
+    border-color: $searchbtnColor;
+    border-width: 2px;
+    color: $searchbtnColor;
+    font-size: $medium;
+    letter-spacing: 0.03rem;
+
+    &:hover {
+      border: 2px solid $btnhoverColor;
+    }
+  }
+
+  &.split-cancel-btn {
+    border-color: $searchbtnColor;
+    border-width: 2px;
+    color: $searchbtnColor;
+    font-size: $medium;
+    letter-spacing: 0.03rem;
+    justify-content: flex-start;
+    padding-left: 18px;
+
+    &:hover {
+      border: 2px solid $btnhoverColor;
+    }
+
+    &::after {
+      content: '';
+      font-weight: bold;
+      border-right: 1px solid rgb(16, 34, 171);
+      height: 100%;
+      position: absolute;
+      right: 0;
+      width: 43px;
+      border-style: solid;
+      border-color: #ccc;
+      border-width: 0 0 0 3px;
+    }
+  }
+
+  &.margin-normal {
+    margin: 0 15px 0 0;
+  }
+}
+
+.reportButton {
+  .receiveitembtn {
+    border: 1px #fe5200;
+    border-color: #fe5200;
+    color: #fe5200;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: Uppercase;
+    border: 2px solid #fe5200;
+
+    &:hover {
+      border-color: #fe5200;
+      background-color: #fe5200;
+      color: #fff;
+    }
+  }
+
+  .receiveitemExcelBtn {
+    border-color: #fe5200;
+    cursor: pointer;
+    color: #fe5200;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: Uppercase;
+    padding: 10px 15px;
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid #fe5200;
+
+    &:hover {
+      border-color: #fe5200;
+      background-color: #fe5200;
+      color: #fff;
+    }
+  }
+
+  // .redDropDown{
+  //   .inp--field{
+  //     border: 2px solid red;
+  //     color:red
+  //   }
+  //   .cross--icon{
+  //     color: red !important;
+
+  //   }
+  // }
+}
+
+.SortingIcons {
+  position: relative;
+
+  & .up {
+    opacity: 0.5;
+    position: absolute;
+    top: 0%;
+    right: 5px;
+    transform: translate(0%, -20%);
+
+    &:hover {
+      opacity: 1;
+    }
+
+    &.active {
+      opacity: 1;
+    }
+  }
+
+  & .down {
+    position: absolute;
+    top: 50%;
+    right: 5px;
+    opacity: 0.5;
+    transform: translate(0%, -25%);
+
+    &:hover {
+      opacity: 1;
+    }
+
+    &.active {
+      opacity: 1;
+    }
+  }
+}
+
+.css-tsho1q-MuiTableCell-root {
+  padding: 0px 16px
+}
+
+.css-19kzrtu .input--wrapper {
+  margin-bottom: 0px;
+}
+
+// .css-1p806sr-MuiTypography-root{
+//   background-color:rgba(0, 0, 0, 0) ;
+// }
+.css-1p806sr-MuiTypography-root {
+  background-color: transparent !important;
+}
+
+.input--style {
+  text-align: left;
+  display: flex;
+  height: 30px;
+  width: 100%;
+  padding: 6px;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1 0 0;
+  border-radius: 4px;
+  border: 2px solid #dddddd;
+
+  &:focus {
+    border-color: #0086FF;
+  }
+}
+
+.activeBtn {
+  margin-right: 10px !important;
+  font-size: 12px !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+  border-radius: 30px !important;
+  text-transform: uppercase !important;
+
+  &:hover {
+    background-color: #0086ff !important;
+    color: white;
+  }
+}
+
+.filter-input {
+  .field {
+    &:focus {
+      border-color: #157AFF;
+    }
+  }
+}
+
+
+.autoTransPageTabContainer {
+  padding: 0px 22px;
+
+  .MuiTab-root {
+    letter-spacing: 0em;
+    padding: 17px 15px !important;
+    margin: 0px;
+    color: #444;
+    font-weight: 600;
+  }
+
+}
+
+.filter-input {
+  .field {
+    &:focus {
+      border-color: #157AFF;
+    }
+  }
+}
+
+.ticket-textarea::placeholder {
+  color: #777777;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0em;
+  text-align: left;
+
+  &:focus {
+    border: 2px solid $primary;
+  }
+}
+
+.ticket-textarea {
+  &:focus-visible {
+    outline-color: $primary;
+  }
+}
+
+//draggableItem
+
+.item {
+  // padding: 20px;
+  position: relative;
+}
+
+.unselectedItem {
+  border: 1px solid #0086ff;
+  background-color: #f2f9ff;
+}
+
+.selectedItem {
+  border: 1px solid #0086ff;
+  background-color: #f2f9ff;
+}
+
+.normalItem {
+  border: 1px solid gray;
+  background-color: rgb(244 244 244);
+}
+
+.selectedItem,
+.selected2 {
+
+  &::after,
+  &::before {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    content: '';
+    background-color: white;
+    display: inline-block;
+    border: 1px solid #0086ff;
+  }
+}
+
+.selectedItem {
+  &::after {
+    right: -7px;
+    top: -7px;
+  }
+
+  &::before {
+    left: -7px;
+    top: -7px;
+  }
+}
+
+.selected2 {
+  &::after {
+    right: -7px;
+    bottom: -7px;
+  }
+
+  &::before {
+    left: -7px;
+    bottom: -7px;
+  }
+}
+
+//ticket formate
+#scissors {
+  height: 43px;
+  /* image height */
+  width: 100%;
+  margin: auto auto;
+  background-image: url('http://i.stack.imgur.com/cXciH.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+}
+
+#scissors div {
+  position: relative;
+  top: 50%;
+  border-top: 3px dashed black;
+  margin-top: -3px;
+}
+
+.input-witth-label {
+  padding: 0px 0px 0px 6px;
+  border-radius: 6px;
+  display: flex;
+  height: 40px;
+  width: 100%;
+  border: 1px solid #BABABA;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+}
+
+
+.CityPairRateMatrix {
+  .input--wrapper {
+    margin-bottom: 0px;
+
+    .input--content {
+      input {
+        height: 30px;
+      }
+    }
+  }
+}
+.partyMasterPageTabContainer {
+  padding: 0px 22px;
+
+  .MuiTab-root {
+    letter-spacing: 0em;
+    padding: 17px 15px !important;
+    margin: 0px;
+    color: #444;
+    font-weight: 600;
+  }
+
+}
+
+.assignCity--field {
+  width: 100%;
+  border: 2px solid $defborderColor;
+  background: $white;
+  height: 40px;
+  border-radius: 6px;
+  outline: none;
+  padding: 7px 13px;
+  font-size: 13px;
+  color:  #666;//$text;
+  font-weight: 500;
+  white-space: nowrap; 
+  overflow: hidden; 
+  text-overflow: ellipsis; 
+  cursor: pointer;
+
+  &.disable {
+    background: $disabledInput;
+    pointer-events: none;
+    cursor: not-allowed;
+    color: $disabledInputColor;
+  }
+
+  &:focus , &.active {
+    border: 2px solid #0086ff;
+  }
+}

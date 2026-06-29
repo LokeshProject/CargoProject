@@ -1,0 +1,114 @@
+%flex {
+  display: flex;
+}
+
+%flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+%flex-align-center {
+  display: flex;
+  align-items: center;
+}
+
+%action-btn {
+  color: #fff;
+  padding: 3px 15px;
+  border-radius: 13px;
+  font-size: 13px;
+}
+
+.search--btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ff9c08;
+  text-transform: uppercase;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 16px;
+  letter-spacing: 0.03rem;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 12px;
+  margin: 0 10px;
+  &:hover {
+    background: #d98507;
+  }
+}
+.dashed--btn {
+  background: #fff;
+  border: 2px solid #ff9c08;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-transform: uppercase;
+  color: #ff9c08;
+  padding: 10px 15px;
+  font-size: 14px;
+  letter-spacing: 0.03rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 0 10px;
+
+  &:hover {
+    color: #fff;
+    background: #ff9c08;
+  }
+}
+
+.Open {
+  @extend %action-btn;
+  background: #ed8077;
+  // padding: 2px 8px;
+
+  // font-weight: 500;
+}
+.Closed {
+  @extend %action-btn;
+  background: #448a1a;
+}
+.Cancelled {
+  @extend %action-btn;
+  background: #777;
+}
+
+.accepted {
+  @extend %action-btn;
+  width: max-content;
+  background: #46891c;
+}
+
+.pending {
+  @extend %action-btn;
+  width: max-content;
+  background: #f38f25;
+}
+
+.partially {
+  @extend %action-btn;
+  width: max-content;
+  background: #a2ad30;
+}
+.rejected {
+  @extend %action-btn;
+  width: max-content;
+  background: #f0451b;
+}
+
+.up {
+  position: relative;
+  top: -5px;
+  right: -8px;
+  cursor: pointer;
+}
+.down {
+  position: relative;
+  top: 5px;
+  // left: -0.3px;
+  cursor: pointer;
+}

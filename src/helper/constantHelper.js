@@ -1,0 +1,16 @@
+export const lrSearchColumns = [
+  { header: 'Select', id: 'BookingID', isDefault: true, isMandatory: true, isSelected: true },
+  { header: 'LR No.', id: 'LRNo', isDefault: true, isMandatory: true, isSelected: true },
+  { header: 'LR No. Format', id: 'FormattedLRNO', isDefault: true, isMandatory: false, isSelected: true },
+  { header: 'LR No. Manual', id: 'ManualLRNo', isDefault: true, isMandatory: false, isSelected: true },
+  { header: 'Booking Date & Time', id: 'BookingDateTime', isDefault: true, isMandatory: true, isSelected: true },
+  { header: 'LR No. Status', id: 'Status', isDefault: true, isMandatory: true, isSelected: true },
+  { header: 'Challan No.', id: 'VoucherNo', isDefault: true, isMandatory: true, isSelected: true },
+  { header: 'Payment Type', id: 'PaymentType', isDefault: true, isMandatory: true, isSelected: true },
+  { header: 'Sender Name', id: 'Sender', isDefault: false, isMandatory: false, isSelected: true },
+  { header: 'Sender Number', id: 'SenderMobileNo', isDefault: false, isMandatory: false, isSelected: true },
+  { header: 'Receiver Name', id: 'RecName', isDefault: false, isMandatory: false, isSelected: true },
+  { header: 'Receiver Number', id: 'RecMobileNo', isDefault: false, isMandatory: false, isSelected: true },
+  { header: 'Source Branch', id: 'BookingBranchName', isDefault: true, isMandatory: true, isSelected: true },
+  { header: 'Destination Branch', id: 'DestinationBranchName', isDefault: true, isMandatory: true, isSelected: true },
+]

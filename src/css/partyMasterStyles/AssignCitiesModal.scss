@@ -1,0 +1,16 @@
+.city-item {
+    padding: 10px 12px 6px 12px;
+    height: 35px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #444444;
+    cursor: pointer;
+    outline: none; /* Remove default focus outline */
+    transition: background-color 0.3s, color 0.3s; /* Smooth transition */
+}
+
+.city-item:hover,
+.city-item:focus {
+    background-color: #e0f0ff; /* Light blue background on hover/focus */
+    color: #157AFF; /* Change text color on hover/focus if desired */
+}

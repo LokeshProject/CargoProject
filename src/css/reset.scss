@@ -1,0 +1,246 @@
+/**
+Use a better box model (opinionated).
+*/
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+/**
+Use a more readable tab size (opinionated).
+*/
+
+:root {
+	-moz-tab-size: 4;
+	tab-size: 4;
+    font-size: 10px; // for rem usage
+}
+
+.MuiAutocomplete-root{
+	width: 50%;
+    margin: 10px;
+}
+
+.css-1bhej7b-MuiPaper-root{
+	:last-child{
+		// margin-bottom: 0px !important;
+	}
+}
+
+.css-v54oeo-MuiButtonBase-root-MuiCheckbox-root{
+	padding: 0px 9px !important;
+}
+
+.css-1p806sr-MuiTypography-root{
+ font-size: 13px !important;
+ background-color: white !important;
+}
+.css-1jxdcj3-MuiSvgIcon-root{
+	width: 1.2em !important;
+    height: 1.2em !important;
+}
+// .css-oan6wm-MuiInputBase-root-MuiOutlinedInput-root{
+// 	font-size: 13px !important;
+// }
+// .css-1fmeldw-MuiFormLabel-root-MuiInputLabel-root{
+// 	font-size: 14px !important;
+// }
+.css-4dlt32-MuiPaper-root{
+	padding-top: 0px !important;
+	padding-bottom: 0px !important;
+}
+
+.css-b2fhez-MuiPaper-root{
+	padding: 0px !important;
+}
+
+.css-1vyn22d-MuiDivider-root{
+	margin: 0px -6px 0px 0px!important;
+}
+.css-19kzrtu{
+	padding:  0px !important;
+	padding-top: 5px !important;
+	.input--wrapper{
+		margin-bottom: 5px;
+	}
+}
+.css-1l4r2is-MuiButtonBase-root-MuiTab-root{
+	font-size: 12px !important;
+}
+.css-1d3z3hw-MuiOutlinedInput-notchedOutline{
+	//border: 0.2em dotted #0086ff !important;
+    border-radius: 5px !important;
+}
+.css-oan6wm-MuiInputBase-root-MuiOutlinedInput-root{
+	// border-style: dotted !important;
+}
+
+.css-1ujnqem-MuiTabs-root{
+	min-height: 0px !important;
+}
+
+.css-1l4r2is-MuiButtonBase-root-MuiTab-root{
+	min-height: auto !important;
+	padding: 5px 16px !important;
+}
+
+// .css-1veeks3{
+// 	width:33% !important;
+// }
+
+/**
+1. Correct the line height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+*/
+
+html {
+	line-height: 1.15; /* 1 */
+	-webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/**
+Remove the margin in all browsers.
+Improve consistency of default fonts in all browsers. (https://github.com/sindresorhus/modern-normalize/issues/3)
+*/
+
+body {
+	margin: 0;
+	font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+    font-size: 1.4rem;
+}
+
+/**
+Add the correct height in Firefox.
+*/
+
+hr {
+	height: 0;
+}
+
+/**
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+	font-weight: bolder;
+}
+
+/**
+Add the correct font size in all browsers.
+*/
+
+small {
+	font-size: 80%;
+}
+
+/**
+Prevent 'sub' and 'sup' elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+	font-size: 75%;
+	line-height: 0;
+	position: relative;
+	vertical-align: baseline;
+}
+
+sub {
+	bottom: -0.25em;
+}
+
+sup {
+	top: -0.5em;
+}
+
+/*
+Forms
+=====
+*/
+
+/**
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+*/
+
+button,
+input,
+select {
+	border: 0;
+    background-image: none;
+    background-color: transparent;
+	box-shadow: none;
+	outline: none;
+	font-family: inherit; /* 1 */
+	font-size: 100%; /* 1 */
+	line-height: 1.15; /* 1 */
+	margin: 0; /* 2 */
+}
+
+/**
+Remove the inheritance of text transform in Edge and Firefox.
+1. Remove the inheritance of text transform in Firefox.
+*/
+
+button,
+select { /* 1 */
+	text-transform: none;
+}
+
+/**
+Correct the inability to style clickable types in iOS and Safari.
+*/
+
+button,
+[type='button'],
+[type='reset'],
+[type='submit'] {
+	-webkit-appearance: button;
+}
+
+/**
+Remove the inner border and padding in Firefox.
+*/
+
+button::-moz-focus-inner,
+[type='button']::-moz-focus-inner,
+[type='reset']::-moz-focus-inner,
+[type='submit']::-moz-focus-inner {
+	border-style: none;
+	padding: 0;
+}
+
+/**
+Restore the focus styles unset by the previous rule.
+*/
+
+button:-moz-focusring,
+[type='button']:-moz-focusring,
+[type='reset']:-moz-focusring,
+[type='submit']:-moz-focusring {
+	outline: 1px dotted ButtonText;
+}
+
+/**
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+[type='number']::-webkit-inner-spin-button,
+[type='number']::-webkit-outer-spin-button {
+	height: auto;
+}
+
+/**
+Remove the gray background on active links in IE 10.
+*/
+
+a {
+	background-color: transparent;
+	text-decoration: none;
+	color: inherit;
+}

@@ -1,0 +1,145 @@
+.container {
+    font-size: $regular;
+    font-weight: 400;
+    color: $grayColor;
+    min-height: 100vh;
+    animation: opaqueout 1s ease;
+}
+
+.hide {
+    display: none;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.ellipsis {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.btn {
+    padding: 15px 0;
+    text-align: center;
+    color: $white;
+    @extend %font-size-xl-weight-strong;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba($black, 0.2);
+}
+
+// .err-text {
+//     @extend %font-size-large-weight-strong;
+//     color: $errorText;
+//     background-color: $errorBackground;
+//     padding: 15px;
+//     text-align: center;
+//     line-height: 1.6;
+//     a {
+//         text-decoration: underline;
+//     }
+// }
+
+// .err-screen {
+//     @extend %flex-center;
+//     @extend .err-text;
+//     flex-direction: column;
+//     height: 100vh;
+// }
+
+.layer {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba($black, 0.6);
+    z-index: 1000;
+    @extend %flex-center;
+}
+
+// .alert {
+//     @extend %flex-center;
+//     @extend .layer;
+//     @extend %font-size-large-weight-strong;
+//     &--content {
+//         padding: 25px 15px;
+//         width: calc(100% - 30px);
+//         border-radius: 15px;
+//         background-color: $white;
+//         text-align: center;
+//         animation: popout 0.3s ease;
+//         &.error {
+//             background-color: $errorBackground;
+//             color: $errorText;
+//         }
+//         .err-btn {
+//             background: $errorText;
+//             color: #fff;
+//             width: 30%;
+//             text-align: center;
+//             margin: 35px auto 0;
+//             padding: 10px;
+//             border-radius: 5px;
+//         }
+//     }
+// }
+
+%flex {
+    display: flex;
+}
+
+%align-center {
+    display: flex;
+    align-items: center;
+}
+
+%justify-center {
+    display: flex;
+    justify-content: center;
+}
+
+%flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+%strong-weight {
+    font-weight: 600;
+}
+
+%font-size-xl {
+    font-size: $xl;
+}
+
+%font-size-large {
+    font-size: $large;
+}
+
+%font-size-xl-weight-strong {
+    font-size: $xl;
+    font-weight: 600;
+}
+
+%font-size-large-weight-strong {
+    font-size: $large;
+    font-weight: 600;
+}
+
+@keyframes topup {
+    0% { transform: translateY(50%); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes opaqueout {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@keyframes popout {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}

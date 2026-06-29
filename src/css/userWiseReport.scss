@@ -1,0 +1,188 @@
+.userReport {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .userReport-heading{
+        font-weight: 600;
+        font-size: 16px;
+        color: black;
+        padding: 0px;
+        margin: 0px;
+        color: #444;
+    }
+    .userReport-buttons {
+        display: flex;
+        gap: 10px;
+        .userWisereporttembtn {
+            border-color: #fe5200;
+            cursor: pointer;
+            color: #fe5200;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: Uppercase;
+            // padding: 5px 13px;
+            width: 100%;
+            border-radius: 5px;
+            border: 2px solid #fe5200;
+            &:hover {
+              border-color: #fe5200;
+              background-color: #fe5200;
+              color: #fff;
+            }
+            &:focus{
+                border-color: black;
+            }
+        }
+    
+        .userWisereporttemExcelBtn {
+            border-color: #fe5200;
+            cursor: pointer;
+            color: #fe5200;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: Uppercase;
+            padding: 10px 15px;
+            width: 100%;
+            border-radius: 5px;
+            border: 2px solid #fe5200;
+    
+            &:hover {
+                border-color: #fe5200;
+                background-color: #fe5200;
+                color: #fff;
+            }
+            &:focus{
+                border-color: black;
+            }
+        }
+    }
+
+}
+.scroll{
+    ::-webkit-scrollbar {
+        -webkit-appearance: none;
+        width: 7px;
+        background-color: #d9d9d9;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        border-radius: 4px;
+        background-color: rgba(0, 0, 0, .5);
+        -webkit-box-shadow: 0 0 1px rgba(244, 30, 30, 0.5);
+    }
+    .filter-data-row{
+        border: 1px solid rgb(214, 214, 214) !important;
+        border-top: 2px solid #DAEDFE !important;
+        border-radius: 10px;
+    }
+    .filter-data-row-BorderNone{
+        border-top: 2px solid #DAEDFE !important;
+        border-radius: 10px;
+        td {
+            span {
+              white-space: nowrap;
+              // width: 103px;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              display: block;
+              cursor: pointer;
+            }
+          }
+    }
+}
+.sammary-heading{
+    background-color: #b6defe;
+    td{
+        font-size: 12px !important;
+        font-weight: 900 !important;
+        color: black !important;
+    }
+    height:35px;
+}
+.userWiseReportHeading {
+    background: rgb(213, 236, 254);
+    padding: 10px 0px !important;
+    padding-left: 10px !important;
+    padding-right: 5px !important;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+    color: black;
+}
+
+.userWiseReportSubHeading {
+    background: #f0f9ff;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    // color: black;
+    text-align: left;
+    padding: 10px 10px !important;
+    padding-left: 10 !important;
+}
+.userWiseReportSubTotal{
+    padding: 10px 0px;
+    padding-right: 5px !important;
+    background-color: #eeeeee;
+    //   border: 1px gray;
+    color: #4c4c4c !important;
+    font-weight: 900 !important;
+    font-size: 12px !important;
+    // border-right: 1px solid rgb(214, 214, 214) !important;
+    border-top: 1px solid rgb(214, 214, 214) !important;
+}
+.receivedTr {
+    &:hover {
+      background-color: #e1dedc;
+    }
+
+    .userwiseTD {
+      padding: 8px 6px;
+      //   border: 1px gray;
+      font-size: 12px !important;
+      border-right: none !important;
+      border-top: 1px solid rgb(214, 214, 214) !important;
+      white-space: pre-line;
+      font-weight: 500;
+      font-size: 12px;
+      color: #444;
+      .status{
+        color: black;
+        padding: 3px 0px;
+        padding-left: 5px;
+        background-color: #46891C;
+        border-radius: 50px;
+        text-align: start;
+        width: auto;
+      }
+
+    }
+  }
+  .partyMasterExcelBtn {
+      border-color: #fe5200;
+      cursor: pointer;
+      color: #fe5200;
+      font-size: 14px;
+      font-weight: bold;
+      text-transform: Uppercase;
+      padding: 10px 15px;
+      width: 100%;
+      border-radius: 5px;
+      border: 2px solid #fe5200;
+      &:hover {
+          border-color: #fe5200;
+          background-color: #fe5200;
+          color: #fff;
+      }
+      &:focus {
+          border-color: black;
+      }
+  }
+  #partyExportToExlbtn{
+    display: none !important;
+  }
+  .userwise-collection-table{
+    .header,.subHeader,.header2{
+        height: 30px;
+        position: sticky;
+    }
+  }
